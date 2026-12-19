@@ -1,0 +1,2 @@
+PVOU Alpha 0.1
+Serve this folder over HTTPS for iPhone PWA installation. Open index.html in Safari, Share > Add to Home Screen. Open online once and wait for service worker installation before testing airplane mode. For local desktop testing: python -m http.server 8000 from this folder, then http://localhost:8000. Local file preview is not a PWA and local storage may vary. Cloud sync is not implemented. Export backups from Menu. All progression modules are placeholders. No device testing has been performed.
